@@ -8,9 +8,13 @@ PyNeb é o `interpretador` Principal para a linguagem `Nebula`.
 ---
 
 Para `Valores e Data Structures` entre [aqui]().
+
 Para `Funções e Built-Ins` entre [aqui]().
+
 Para `Variáveis` entre [aqui]().
+
 Para `Loops` entre [aqui]().
+
 Para `Condicionais e Se/Senão` entre [aqui]().
 
 
